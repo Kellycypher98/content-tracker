@@ -1,5 +1,9 @@
 # Content Tracker
 
+[![CI](https://github.com/Kellycypher98/content-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/Kellycypher98/content-tracker/actions/workflows/ci.yml)
+
+**Live demo:** https://content-tracker-gilt.vercel.app
+
 A personal content operations app for **thecypher_hq**, my tech and security Instagram page. I publish short explainers and need one place to manage the full pipeline: idea, hook, script, caption, scheduled post, published reel, and engagement review.
 
 ## What works now
@@ -41,6 +45,7 @@ The MVP is deliberately local-first so it runs with no account and no keys. The 
 - **Snapshots, not overwrites.** Engagement is a time series, so each check is a new snapshot and growth between checks is computable.
 - **Honest missing data.** Metrics Instagram does not show are `null` end to end, in the type, the insight logic and the database.
 - **Accessible by default.** Labelled controls, visible focus states, keyboard-operable pipeline buttons instead of drag-only interaction, and a responsive board.
+- **Quiet ops-ledger design.** Summary numbers first, hairline pipeline columns, one indigo accent, tabular metrics, light and dark themes, search and stage filters with a live count. The full token and pattern spec is in [DESIGN.md](DESIGN.md).
 
 ## Ownership
 
@@ -51,7 +56,7 @@ Personal project, solely owned by me. Not university work, not employer work, an
 1. Supabase auth and sync, replacing local storage with the RLS schema above
 2. Caption and hashtag library with reuse tracking
 3. Charts for views and saves over time, plus hook and topic breakdowns
-4. Deploy a public demo and add screenshots
+4. Add screenshots of the pipeline board and weekly review
 
 ## CV bullet
 
